@@ -1,0 +1,8 @@
+data/
+crop_encoder.pkl
+fertilizer_model_npk.pkl
+fertilizer_model.pkl
+fertilizer_full_model.pkl
+soil_encoder.pkl
+__pycache__
+*.pkl
